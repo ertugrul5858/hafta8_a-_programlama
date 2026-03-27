@@ -1,0 +1,24 @@
+┌──(kali㉿kali1337)-[~]
+└─$ nano client2.py
+                                                                                                                                                                                                                                           
+┌──(kali㉿kali1337)-[~]
+└─$ python3 client2.py
+Received b'Hello, world'
+                                                                                                                                                                                                                                           
+┌──(kali㉿kali1337)-[~]
+└─$ nano client4.py
+                                                                                                                                                                                                                                            
+┌──(kali㉿kali1337)-[~]
+└─$ python3 client4.py
+Error connecting to server socket [Errno 111] Connection refused
+                                                                                                                                                                                                                                            
+┌──(kali㉿kali1337)-[~]
+└─$ python3 client4.py
+Connected to chat!
+merhaba anıl
+┌──(kali㉿kali1337)-[~]
+└─$ python3 client4.py
+Connected to chat!
+merhaba anıl 
+
+
